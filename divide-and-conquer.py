@@ -14,7 +14,7 @@ def merge_sort(arr):
 
 
 def merge(left, right):
-    merged = list()햣 
+    merged = list()
     while left and right:
         if left[0] < right[0]:
             merged.append(left.pop(0))
