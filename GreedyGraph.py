@@ -108,7 +108,7 @@ def dijkstra(graph, r):
         S.append(u)
 
         for v, w in graph[u]:
-            if v not in S and d[u] + w < d[v]:  # Prim과 여기만 다름!
+            if v not in S and d[u] + w < d[v]:  # Prim과 차이점
                 d[v] = d[u] + w
                 prev[v] = u
                 heapq.heappush(pq, (d[v], v))
